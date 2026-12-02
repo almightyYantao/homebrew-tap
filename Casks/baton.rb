@@ -1,6 +1,6 @@
 cask "baton" do
-  version "1.0.0"
-  sha256 "40b28b07d20f6cc23038d3a01068d049100846cc5d9b2e7ae47f17898ba58efa"
+  version "1.0.1"
+  sha256 "acc0f60f4342eb5b51bd3d118dbb6c68456761cc5afb0c55226230231325dc69"
 
   url "https://github.com/almightyYantao/Baton-Public/releases/download/v#{version}/Baton-#{version}.dmg"
   name "Baton"
